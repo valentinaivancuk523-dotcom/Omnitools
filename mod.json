@@ -1,0 +1,15 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "user.omnitools",
+    "name": "OmniTools",
+    "version": "1.0.0",
+    "developer": "OmniTools",
+    "description": "Safe Mode, Auto Safe Mode, Noclip, Speedhack, and Click Macro Bot for Geometry Dash 2.2.145 (2.2091).",
+    "tags": ["cheat", "gameplay", "utility"]
+}
